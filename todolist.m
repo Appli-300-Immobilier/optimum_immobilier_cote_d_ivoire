@@ -4,12 +4,9 @@
 - **Company Name:** Optimum Immobilier Côte d'Ivoire
 - **Directory:** optimum_immobilier_cote_d_ivoire
 - **Address/Contact:** 
-  - 22000264, Abidjan, Céte d'Ivoire
-  - 
-  - +225 56 45 55 05
-  - 
-  - Optimumimo@gmail.com
-- **Description:** 
+  - Abidjan, Côte d'Ivoire
+  - +225 564 555 05 / +225 054 469 272 3
+- **Description::** 
 - **Social Media:** https://www.facebook.com/profile.php?id=100057073735355
 - **Logo Asset:** _To be sourced/created_
 

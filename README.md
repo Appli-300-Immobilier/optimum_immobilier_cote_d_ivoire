@@ -53,7 +53,7 @@ Accès Admin direct : `localhost:5173/admin` (après connexion)
 
 **Optimum Immobilier Côte d'Ivoire**
 * **Localisation :** Abidjan, Côte d'Ivoire
-* **Contact :** +225 56 45 55
+* **Contact :** +225 564 555 05 / +225 054 469 272 3
 * **Email :** contact@optimumimmobiliercotedivoire.cm
 * **Social :** [Facebook](https://www.facebook.com/profile.php?id=100057073735355) | [WhatsApp](https://wa.me/237225564555)
 
